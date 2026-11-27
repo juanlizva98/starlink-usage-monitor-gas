@@ -10,6 +10,15 @@ Sistema automatizado *serverless* desarrollado en **Google Apps Script** para mo
 * **Control de Estado sin Duplicados:** Utiliza `PropertiesService` para registrar qué umbrales (80% y 100%) ya fueron notificados en el ciclo de facturación actual, reiniciándose automáticamente al cambiar de mes.
 * **Detección Dinámica de Planes:** Calcula el límite contratado combinando bloques recurrentes (`recurringBlocks`), recargas (`topUpBlocks`) o metadatos del plan en GB/TB.
 
+ ## 🛠️ Funciones Útiles
+
+Puedes seleccionar y ejecutar cualquiera de estas funciones desde el menú superior del editor de Google Apps Script:
+
+* `monitorearStarlink()`: Función principal que audita el consumo y envía alertas a Telegram (asignar al *Trigger* horario).
+* `probarTelegram()`: Envía un mensaje de verificación para comprobar que el token y el `chat_id` estén bien configurados.
+* `listarTodasLasAntenas()`: Imprime en el registro de ejecución todas las terminales de tus cuentas con su apodo y límite en GB.
+* `reiniciarHistorialAlertas()`: Limpia la memoria de alertas enviadas en `PropertiesService` (útil durante pruebas).
+
 ## 🔄 Flujo de Funcionamiento
 
 ```text
